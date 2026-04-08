@@ -1,0 +1,10 @@
+{
+  "name": "todo-api-node-core",
+  "version": "1.0.0",
+  "description": "Simple RESTful To-Do API using Node.js core modules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
